@@ -1,71 +1,40 @@
-# Getting Started with Create React App
+# joebegs.com (Next.js)
 
-This project was bootstrapped with [Create React App](https://github.com/facebook/create-react-app).
+Next.js 15 (App Router, TypeScript). No database, no environment variables.
 
-## Available Scripts
+## Run it
 
-In the project directory, you can run:
+```bash
+npm install
+npm run dev      # http://localhost:3000
+npm run build && npm start
+```
 
-### `npm start`
+## Deploy
 
-Runs the app in the development mode.\
-Open [http://localhost:3000](http://localhost:3000) to view it in your browser.
+**Vercel (recommended):** push this folder to a GitHub repo, then vercel.com > Add New > Project > import the repo. Framework is detected as Next.js; accept the defaults. Add joebegs.com under Settings > Domains. Or from this folder: `npx vercel --prod`.
 
-The page will reload when you make changes.\
-You may also see any lint errors in the console.
+Any host that runs Next.js (Netlify, Cloudflare, Render, a Node server) also works.
 
-### `npm test`
+## Where to edit things
 
-Launches the test runner in the interactive watch mode.\
-See the section about [running tests](https://facebook.github.io/create-react-app/docs/running-tests) for more information.
+| What | File |
+| --- | --- |
+| Upcoming shows (past shows hide themselves) | `data/shows.ts` |
+| YouTube Shorts (short form) | `data/videos.ts` > `shorts` (titles and covers load from YouTube; section hides while empty) |
+| YouTube long form videos | `data/videos.ts` > `longForm` (titles and thumbnails load from YouTube) |
+| T1K and Shangrila links | `data/podcasts.ts` (a button only appears once its link is filled in) |
+| Booking form and social links | `data/site.ts` |
+| Bio text | `components/About.tsx` |
+| Colors, fonts, spacing | `app/globals.css` (colors are the variables at the top) |
+| Photos | `public/img/` |
 
-### `npm run build`
+The page re-renders hourly (`revalidate` in `app/page.tsx`), which is how past shows drop off and YouTube titles stay fresh without a redeploy.
 
-Builds the app for production to the `build` folder.\
-It correctly bundles React in production mode and optimizes the build for the best performance.
+## Before going live
 
-The build is minified and the filenames include the hashes.\
-Your app is ready to be deployed!
-
-See the section about [deployment](https://facebook.github.io/create-react-app/docs/deployment) for more information.
-
-### `npm run eject`
-
-**Note: this is a one-way operation. Once you `eject`, you can't go back!**
-
-If you aren't satisfied with the build tool and configuration choices, you can `eject` at any time. This command will remove the single build dependency from your project.
-
-Instead, it will copy all the configuration files and the transitive dependencies (webpack, Babel, ESLint, etc) right into your project so you have full control over them. All of the commands except `eject` will still work, but they will point to the copied scripts so you can tweak them. At this point you're on your own.
-
-You don't have to ever use `eject`. The curated feature set is suitable for small and middle deployments, and you shouldn't feel obligated to use this feature. However we understand that this tool wouldn't be useful if you couldn't customize it when you are ready for it.
-
-## Learn More
-
-You can learn more in the [Create React App documentation](https://facebook.github.io/create-react-app/docs/getting-started).
-
-To learn React, check out the [React documentation](https://reactjs.org/).
-
-### Code Splitting
-
-This section has moved here: [https://facebook.github.io/create-react-app/docs/code-splitting](https://facebook.github.io/create-react-app/docs/code-splitting)
-
-### Analyzing the Bundle Size
-
-This section has moved here: [https://facebook.github.io/create-react-app/docs/analyzing-the-bundle-size](https://facebook.github.io/create-react-app/docs/analyzing-the-bundle-size)
-
-### Making a Progressive Web App
-
-This section has moved here: [https://facebook.github.io/create-react-app/docs/making-a-progressive-web-app](https://facebook.github.io/create-react-app/docs/making-a-progressive-web-app)
-
-### Advanced Configuration
-
-This section has moved here: [https://facebook.github.io/create-react-app/docs/advanced-configuration](https://facebook.github.io/create-react-app/docs/advanced-configuration)
-
-### Deployment
-
-This section has moved here: [https://facebook.github.io/create-react-app/docs/deployment](https://facebook.github.io/create-react-app/docs/deployment)
-
-### `npm run build` fails to minify
-
-This section has moved here: [https://facebook.github.io/create-react-app/docs/troubleshooting#npm-run-build-fails-to-minify](https://facebook.github.io/create-react-app/docs/troubleshooting#npm-run-build-fails-to-minify)
-# joe_begley_comedy
+- `data/podcasts.ts`: the T1K links are blank. Add the Apple, Spotify and YouTube URLs.
+- `data/podcasts.ts`: confirm the Shangrila Apple link works. Its ID has more digits than a normal Apple Podcasts ID.
+- `data/shows.ts`: Friday Jan 22 in Bozeman lists 7:00 PM and 9:00 PM. The Last Best Comedy page lists only 9:00 PM, so confirm the 7:00 show exists.
+- The Booking and Email List buttons both point to the same Google Form.
+- `data/site.ts` sets `SITE_URL` to https://joebegs.com for share previews. Change it if the domain differs.
