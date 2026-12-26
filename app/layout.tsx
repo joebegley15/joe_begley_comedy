@@ -4,9 +4,9 @@ import "./globals.css";
 
 export const metadata: Metadata = {
   metadataBase: new URL(SITE_URL),
-  title: "Joe Begley | Stand-up comedian, Austin TX",
+  title: "Joe Begley | Stand-up comedian",
   description:
-    "Joe Begley is a stand-up comedian based in Austin, Texas. Upcoming shows, videos, the T1K Podcast and booking.",
+    "Joe Begley is a stand-up comedian. Upcoming shows, videos, the T1K Podcast and booking.",
   openGraph: {
     type: "website",
     title: "Joe Begley | Stand-up comedian",

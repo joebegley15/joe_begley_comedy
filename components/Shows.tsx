@@ -30,7 +30,7 @@ export default function Shows() {
         </div>
         <div className="shows-copy">
           <h1 className="name">Joe Begley</h1>
-          <p className="tag">Stand-up comedian · Austin, Texas</p>
+          <p className="tag">Stand-up comedian</p>
           <h2 className="label">Upcoming shows</h2>
           {upcoming.length === 0 ? (
             <p className="empty">No shows on the calendar right now. Join the email list below to hear first.</p>
