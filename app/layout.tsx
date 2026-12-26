@@ -6,11 +6,11 @@ export const metadata: Metadata = {
   metadataBase: new URL(SITE_URL),
   title: "Joe Begley | Stand-up comedian, Austin TX",
   description:
-    "Joe Begley is a stand-up comedian based in Austin, Texas. Upcoming shows, videos, the T1K Podcast and Shangrila, and booking.",
+    "Joe Begley is a stand-up comedian based in Austin, Texas. Upcoming shows, videos, the T1K Podcast and booking.",
   openGraph: {
     type: "website",
     title: "Joe Begley | Stand-up comedian",
-    description: "Upcoming shows, videos, podcasts and booking for stand-up comedian Joe Begley.",
+    description: "Upcoming shows, videos, the T1K Podcast and booking for stand-up comedian Joe Begley.",
     images: [{ url: "/img/stage.jpg", width: 900, height: 1346 }],
   },
   twitter: { card: "summary_large_image" },

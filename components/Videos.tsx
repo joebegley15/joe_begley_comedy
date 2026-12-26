@@ -52,9 +52,9 @@ export default async function Videos() {
           <div className="card-row">
             {items.map((v) => (
               <a key={v.id} href={`https://www.youtube.com/watch?v=${v.id}`} className="card">
-                <div className="thumb thumb-wide duotone">
+                <div className="thumb thumb-wide">
                   {/* eslint-disable-next-line @next/next/no-img-element */}
-                  <img src={`https://i.ytimg.com/vi/${v.id}/hqdefault.jpg`} alt="" loading="lazy" />
+                  <img src={`https://i.ytimg.com/vi/${v.id}/maxresdefault.jpg`} alt="" loading="lazy" />
                   <PlayButton />
                 </div>
                 <h3 className="card-title">{v.title}</h3>

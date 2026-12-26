@@ -1,4 +1,5 @@
-import { FORM_URL, SOCIAL } from "@/data/site";
+import { BOOKING_EMAIL, SOCIAL } from "@/data/site";
+import CopyEmail from "./CopyEmail";
 import { InstagramIcon, TikTokIcon, YouTubeIcon } from "./Icons";
 
 export default function Contact() {
@@ -9,8 +10,7 @@ export default function Contact() {
         <div className="contact-grid">
           <div>
             <h3 className="contact-title">Booking</h3>
-            <p className="muted mb">Clubs, colleges, private events and podcasts.</p>
-            <a className="btn solid" href={FORM_URL}>Get in touch</a>
+            <CopyEmail email={BOOKING_EMAIL} />
           </div>
           <div>
             <h3 className="contact-title">Follow</h3>

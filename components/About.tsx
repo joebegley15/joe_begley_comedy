@@ -7,7 +7,7 @@ export default function About() {
         <div className="about-copy">
           <h2 className="section-title">About</h2>
           <p>
-            Joe Begley is a stand-up comedian based in Austin, Texas. He hosts <em>Live Bait</em>, a live comedy dating show, and <em>Shangrila</em>, his podcast recorded at Creek and Cave Studios in Austin.
+            Joe Begley is a stand-up comedian based in Austin, Texas. He hosts <em>Live Bait</em>, a live comedy dating show.
           </p>
           <p>
             Off stage he runs the Texas and Oklahoma markets for <strong>Don&apos;t Tell Comedy</strong>, building secret pop-up shows in Austin, Houston, Dallas, San Antonio, El Paso, Tulsa and Oklahoma City.
